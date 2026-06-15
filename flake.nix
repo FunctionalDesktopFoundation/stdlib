@@ -12,7 +12,8 @@
           stdlib = pkgs.stdenv.mkDerivation {
             name = "stdlib";
             src = ./.;
-            phases = [ "installPhase" ];
+            dontConfigure = true;
+            dontBuild = true;
             installPhase = ''
               mkdir -p $out/stdlib
               cp -r ./*.qml $out/stdlib/
