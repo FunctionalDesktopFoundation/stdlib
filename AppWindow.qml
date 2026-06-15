@@ -204,7 +204,7 @@ Window {
                         layoutDirection: root.isWindows ? Qt.RightToLeft : Qt.LeftToRight
 
                         Loader {
-                            source: showTrafficLights && !root._mobile ? "../FDF/TrafficLights.qml" : ""
+                            source: showTrafficLights && !root._mobile ? Qt.resolvedUrl("../FDF/TrafficLights.qml") : ""
                             active: showTrafficLights && !root._mobile
                             visible: active
                             onLoaded: {
