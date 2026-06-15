@@ -1,0 +1,39 @@
+module stdlib
+singleton FFI 1.0 FFI.qml
+singleton Settings 1.0 Settings.qml
+singleton Platform 1.0 Platform.qml
+singleton Clipboard 1.0 Clipboard.qml
+singleton Logger 1.0 Logger.qml
+singleton DateTime 1.0 DateTime.qml
+singleton Async 1.0 Async.qml
+singleton Hooks 1.0 Hooks.qml
+singleton Pointer 1.0 Pointer.qml
+AppWindow 1.0 AppWindow.qml
+Dropdown 1.0 Dropdown.qml
+ContextMenu 1.0 ContextMenu.qml
+Expandable 1.0 Expandable.qml
+PanelStack 1.0 PanelStack.qml
+LayoutSplit 1.0 LayoutSplit.qml
+LayoutSidebar 1.0 LayoutSidebar.qml
+LayoutView 1.0 LayoutView.qml
+LayoutRouter 1.0 LayoutRouter.qml
+Suspense 1.0 Suspense.qml
+Masonry 1.0 Masonry.qml
+DynamicGrid 1.0 DynamicGrid.qml
+singleton State 1.0 State.qml
+Slot 1.0 Slot.qml
+Motion 1.0 Motion.qml
+Derived 1.0 Derived.qml
+Reactive 1.0 Reactive.qml
+ViewRouter 1.0 ViewRouter.qml
+BottomRail 1.0 BottomRail.qml
+singleton Notifications 1.0 Notifications.qml
+DoubleTap 1.0 DoubleTap.qml
+singleton IPC 1.0 IPC.qml
+Router 1.0 Router.qml
+Route 1.0 Route.qml
+TabRouter 1.0 TabRouter.qml
+If 1.0 If.qml
+Elif 1.0 Elif.qml
+Else 1.0 Else.qml
+Map 1.0 Map.qml
