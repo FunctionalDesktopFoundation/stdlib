@@ -1,7 +1,7 @@
 import QtQuick
 import QtQuick.Controls
 import QtQuick.Layouts
-import Qt5Compat.GraphicalEffects
+import QtQuick.Effects
 
 Item {
     id: root
@@ -183,9 +183,11 @@ Item {
         color: Theme.palette.surfaceHigh
 
         layer.enabled: root.lifted > 0
-        layer.effect: DropShadow {
-            radius: root.lifted * 6; samples: root.lifted * 10
-            color: Qt.rgba(0, 0, 0, 0.45)
+        layer.effect: MultiEffect {
+            shadowEnabled: true
+            shadowColor: Qt.rgba(0, 0, 0, 0.45)
+            shadowBlur: Math.min(root.lifted * 0.1, 0.5)
+            autoPaddingEnabled: true
         }
 
         Behavior on opacity { NumberAnimation { duration: 100 } }
